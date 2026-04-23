@@ -1,6 +1,6 @@
 # 🛒 FreshCart — MERN Grocery Delivery App
 
-A production-ready full-stack grocery delivery web application built with MongoDB, Express, React, and Node.js. Premium UI inspired by Blinkit/Zepto.
+A production-ready full-stack grocery delivery web application built with MongoDB, Express, React, and Node.js.
 
 ---
 
